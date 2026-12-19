@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://projapati2005-netizen.github.io/jnanokosh-bangla/sitemap.xml
